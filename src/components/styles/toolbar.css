@@ -1,0 +1,15 @@
+.table-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.table-toolbar .ant-btn .anticon {
+  font-size: 14px;
+}
+.table-toolbar .ant-btn > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
